@@ -1,0 +1,29 @@
+# Build products
+build/
+DerivedData/
+
+# Xcode workspace user settings
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+
+# User-specific project files
+**/xcuserdata/
+**/*.xcuserstate
+**/*.moved-aside
+
+# SwiftPM
+.swiftpm/
+.build/
+
+# Bundles
+*.ipa
+*.dSYM
+
+# Logs
+*.log
+
+# macOS files
+.DS_Store
+
+# iOS device support
+device-support/
